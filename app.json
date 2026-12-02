@@ -1,0 +1,830 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-02T12:41:11.018Z",
+  "item": {
+    "title": "Marokko Roadtrip 2027",
+    "subtitle": "Same girls, new horizons 🇲🇦"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "presentation",
+    "showHeader": false,
+    "theme": {
+      "mode": "light",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "gazette",
+        "name": "Gazette",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "e1168da03ffb6028b2da64a86d6657f604e14a1fa67d4a80501a3c9505304566",
+        "guidance": "# Gazette\n\n## Overview\n\nFor apps that tell a story with a map: reports, investigations, history, heritage and public briefings. The reader reads from the top and the map is the evidence. A newspaper page: a slab headline, ruled columns, one brick red.\n\n## Colors\n\nPale newsprint with warm black ink and a dried-brick red for links, the selection and one highlighted series. Dark mode is warm charcoal with a paler brick. Color is rare, so the one red thing on the page is the point of it.\n\n## Typography\n\nProse in a serif at a comfortable size, the app title and the figures in a slab serif, and panel and block titles as small capitals. Write a headline that states the finding, and a first sentence that says why it matters. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a wide narrative panel beside the map, with a footer sequence when the story follows places or stages.\n\n## Elevation & Depth\n\nFlat. Columns are divided by firm one-pixel rules, as a page is; no shadow.\n\n## Shapes\n\nSquare corners throughout; chips stay fully round.\n\n## Components\n\n- **KPI:** the one or two figures the story turns on, each with its source.\n- **List:** the places or events in the order the story tells them.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nA light gray basemap, or imagery when the place itself is the evidence. One layer carries the argument; everything else is quiet context.\n\n## Do's and Don'ts\n\n- Do lead with the finding.\n- Do attribute every figure.\n- Don't add a chart that does not advance the story.\n- Don't use red for more than one thing in a view.",
+        "tokens": {
+          "light": {
+            "background": "#eeebe3",
+            "surface": "#f6f3ec",
+            "surfaceRaised": "#e4dfd5",
+            "foreground": "#130e0a",
+            "foregroundMuted": "#5e5650",
+            "border": "#9e978e",
+            "accent": "#8c2f1f",
+            "accentHover": "#7b291b",
+            "accentActive": "#6a2418",
+            "accentLabel": "#f1eee6"
+          },
+          "dark": {
+            "background": "#14110d",
+            "surface": "#1c1813",
+            "surfaceRaised": "#29241d",
+            "foreground": "#eeebe3",
+            "foregroundMuted": "#a69d92",
+            "border": "#4a433b",
+            "accent": "#ec8b78",
+            "accentHover": "#ee9988",
+            "accentActive": "#f1a798",
+            "accentLabel": "#1a0704"
+          },
+          "typography": {
+            "fontFamily": "Cambria, Georgia, \"Times New Roman\", \"Microsoft YaHei\", \"PingFang SC\", serif",
+            "displayFamily": "Rockwell, \"Roboto Slab\", Georgia, \"Microsoft YaHei\", \"PingFang SC\", serif",
+            "bodySize": 14,
+            "headingSize": 16,
+            "titleSize": 32,
+            "lineHeight": 1.55,
+            "titleWeight": 700,
+            "titleLetterSpacing": -0.02
+          },
+          "spacing": {
+            "gap": 16,
+            "padding": 16
+          },
+          "radius": 0,
+          "overlay": {
+            "opacity": 0.95,
+            "blur": 6
+          },
+          "chart": {
+            "light": [
+              "#8c2f1f",
+              "#1a89c5",
+              "#888500",
+              "#7266bc",
+              "#3d873f",
+              "#c63170",
+              "#098777",
+              "#a25491"
+            ],
+            "dark": [
+              "#ec8b78",
+              "#05cbc6",
+              "#aa5182",
+              "#7bc67b",
+              "#cd98ed",
+              "#a3b3c4",
+              "#d8a942",
+              "#64a9f3"
+            ]
+          },
+          "style": {
+            "panels": "rail",
+            "titles": "caps",
+            "figures": "display"
+          }
+        }
+      },
+      "overrides": {
+        "light": {
+          "background": "#f3eee5",
+          "surface": "#fffaf1",
+          "surfaceRaised": "#ffffff",
+          "foreground": "#183a35",
+          "foregroundMuted": "#656d65",
+          "border": "#d9cbb6",
+          "accent": "#a54d32",
+          "accentHover": "#87402d",
+          "accentActive": "#713626",
+          "accentLabel": "#ffffff",
+          "success": "#26755f",
+          "warning": "#ae651b",
+          "danger": "#b34e36",
+          "info": "#207c83",
+          "chrome": "#173f3b",
+          "chromeText": "#fffaf1",
+          "chromeAccent": "#d9b784"
+        },
+        "typography": {
+          "fontFamily": "Segoe UI, Arial, sans-serif",
+          "displayFamily": "Georgia, serif",
+          "bodySize": 15,
+          "headingSize": 24,
+          "titleSize": 44,
+          "titleWeight": 400,
+          "titleLetterSpacing": -0.035
+        },
+        "spacing": {
+          "gap": 20,
+          "padding": 24
+        },
+        "radius": 24,
+        "overlay": {
+          "opacity": 0.78,
+          "blur": 24
+        },
+        "chart": {
+          "light": [
+            "#26755f",
+            "#c3793c",
+            "#b34e36",
+            "#207c83",
+            "#173f3b",
+            "#b29254"
+          ]
+        },
+        "style": {
+          "panels": "card",
+          "edges": "hairline",
+          "depth": "soft",
+          "titles": "plain",
+          "figures": "display",
+          "figureTone": "text"
+        }
+      }
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "trip-nav",
+            "title": "Navigatie"
+          }
+        ]
+      },
+      "right": {
+        "hidden": false,
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "trip-hero",
+            "title": "Marokko Roadtrip 2027"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-overview",
+            "title": "Overview"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-route",
+            "title": "Routekeuzes"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-detail",
+            "title": "Bestemming"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-timeline",
+            "title": "Day by day"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-highlights",
+            "title": "Highlights"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-stay",
+            "title": "Stay"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-food",
+            "title": "Food & Drink"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-budget",
+            "title": "Budget"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-checklist",
+            "title": "Nog regelen"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-crew",
+            "title": "Travel crew"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-practical",
+            "title": "Practical"
+          },
+          {
+            "type": "customMount",
+            "id": "trip-sources",
+            "title": "Bronnen & inspiratie"
+          }
+        ]
+      }
+    },
+    "layoutMode": "page",
+    "page": {
+      "maxWidth": 1440,
+      "sections": [
+        {
+          "id": "navigation",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-nav",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "overview",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-hero",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            },
+            {
+              "type": "block",
+              "blockId": "trip-overview",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "route",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-route",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            },
+            {
+              "type": "group",
+              "id": "map-column",
+              "span": 8,
+              "rowSpan": 1,
+              "flow": "grid",
+              "items": [
+                {
+                  "type": "map",
+                  "span": 12,
+                  "rowSpan": 1,
+                  "height": {
+                    "min": 420,
+                    "max": 680,
+                    "aspectRatio": 1.4
+                  },
+                  "sticky": true
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "id": "detail-column",
+              "span": 4,
+              "rowSpan": 1,
+              "flow": "grid",
+              "items": [
+                {
+                  "type": "block",
+                  "blockId": "trip-detail",
+                  "span": 12,
+                  "rowSpan": 1,
+                  "surface": "plain",
+                  "showTitle": false
+                }
+              ]
+            },
+            {
+              "type": "block",
+              "blockId": "trip-timeline",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "highlights",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-highlights",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "stay",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-stay",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "food",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-food",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "budget",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-budget",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "checklist",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-checklist",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "crew",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-crew",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "practical",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "trip-practical",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            },
+            {
+              "type": "block",
+              "blockId": "trip-sources",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        }
+      ]
+    },
+    "widgets": [
+      {
+        "id": "trip-home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "trip-scale",
+        "type": "scaleBar",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "elementStyles": [
+      {
+        "id": "sticky-trip-nav",
+        "selector": "[data-page-section=\"navigation\"]",
+        "declarations": {
+          "position": "sticky",
+          "top": "0",
+          "z-index": "30",
+          "padding-block": "8px"
+        }
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "checklist-crew",
+        "bundlePath": "./runtime/behaviors/checklist-crew-fce778baba59a7d7.js",
+        "sourceSha256": "fce778baba59a7d78a58883deb52f0a6107cdff0e641b9c099bbd8187c66ca3c",
+        "modulePaths": [],
+        "config": {
+          "crew": [
+            [
+              "Charlotte",
+              "Char",
+              "Nog geen vaste taak"
+            ],
+            [
+              "Puck",
+              "Puck",
+              "Planning aangejaagd"
+            ],
+            [
+              "Anne",
+              "Dek",
+              "Route uitwerken met Juliette"
+            ],
+            [
+              "Linde",
+              "Lin",
+              "Insidertips gedeeld"
+            ],
+            [
+              "Juliette",
+              "Sjuul",
+              "Route uitwerken met Anne"
+            ],
+            [
+              "Aniek",
+              "Niekie",
+              "Aangesloten; tips via Trix"
+            ]
+          ],
+          "tasks": {
+            "Vliegtickets": [
+              "Definitieve vlucht bevestigen",
+              "Vlucht boeken",
+              "Bagagevoorwaarden controleren",
+              "Paspoortgegevens checken"
+            ],
+            "Auto": [
+              "Huurauto boeken",
+              "Sunny Cars vergelijken",
+              "One-way drop-off Marrakech → Agadir controleren",
+              "Tweede bestuurder nodig?",
+              "Verzekering controleren",
+              "Ruimte voor zes personen én bagage"
+            ],
+            "Route": [
+              "Definitieve 5–6 stops kiezen",
+              "Tafraout ja/nee",
+              "Paradise Valley ja/nee",
+              "Woestijn / Merzouga ja/nee",
+              "Rijtijden controleren",
+              "Aantal nachten per plaats invullen"
+            ],
+            "Accommodaties": [
+              "Marrakech",
+              "Aït-Ben-Haddou",
+              "Tussenstops",
+              "Taghazout / Tamraght"
+            ],
+            "Activiteiten": [
+              "Activiteiten Marrakech",
+              "Atlas / kasbah stops",
+              "Eventuele hike",
+              "Surf / strand",
+              "Restaurants reserveren indien nodig"
+            ],
+            "Budget": [
+              "Gezamenlijk budget afspreken",
+              "Vliegtickets",
+              "Auto",
+              "Benzine",
+              "Accommodaties",
+              "Eten",
+              "Activiteiten",
+              "Gezamenlijke pot ja/nee"
+            ],
+            "Praktisch": [
+              "Reisverzekering",
+              "Roaming / eSIM",
+              "Betaalmiddelen",
+              "Rijbewijs",
+              "Paspoortgeldigheid",
+              "Paklijst",
+              "Offline maps downloaden"
+            ]
+          }
+        },
+        "mounts": [
+          "trip-checklist",
+          "trip-crew"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-02T13:26:18.664Z"
+      },
+      {
+        "id": "trip-budget",
+        "bundlePath": "./runtime/behaviors/trip-budget-cd35c7bb53fa6186.js",
+        "sourceSha256": "cd35c7bb53fa6186848201fc9334037f3bf011bd42a90dec1dbf9f14d03d3445",
+        "modulePaths": [],
+        "config": {
+          "categories": [
+            "Vlucht",
+            "Huurauto",
+            "Benzine",
+            "Accommodaties",
+            "Activiteiten",
+            "Eten & drinken",
+            "Overig"
+          ],
+          "people": [
+            "Charlotte",
+            "Puck",
+            "Anne",
+            "Linde",
+            "Juliette",
+            "Aniek"
+          ]
+        },
+        "mounts": [
+          "trip-budget"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-02T13:27:05.797Z"
+      },
+      {
+        "id": "travel-experience",
+        "bundlePath": "./runtime/behaviors/travel-experience-98c27b37515e366c.js",
+        "sourceSha256": "98c27b37515e366c822a8d3c395e95c5e5d465e30334dec588b1190e41523e6b",
+        "modulePaths": [],
+        "config": {
+          "layerId": "file-like:outputs-datasets-marokko-2027-route-opties-en-tips-dcc5ee1d-geojson",
+          "photos": {
+            "ait": "https://upload.wikimedia.org/wikipedia/commons/8/83/A%C3%AFt_Benhaddou%2C_a_Kasbah.JPG",
+            "marrakech": "https://upload.wikimedia.org/wikipedia/commons/3/39/Djemaa_el_Fna_in_the_evening.jpg",
+            "tizi": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Tizi_n%27Tichka.jpg",
+            "ouarzazate": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kasbah_Taourirt_in_Ouarzazate_2011.jpg",
+            "taghazout": "https://upload.wikimedia.org/wikipedia/commons/4/49/Taghazout_street_-_2026-02-02.jpg",
+            "tafraout": "https://upload.wikimedia.org/wikipedia/commons/6/67/Napoleon%E2%80%99s_Hat_in_Morocco_Tafraoute.jpeg",
+            "paradise": "https://upload.wikimedia.org/wikipedia/commons/4/46/Paradise_Valley_palmiers.jpg"
+          },
+          "places": [
+            [
+              "Flowers",
+              "food-flowers",
+              "Eten",
+              "Heel lekker en leuk, volgens de doorgestuurde tip via Aniek. Exacte locatie nog niet geverifieerd."
+            ],
+            [
+              "Dar Dar",
+              "food-dardar",
+              "Eten & drinken",
+              "Tip ontvangen – details en exacte locatie checken."
+            ],
+            [
+              "Shtatto",
+              "shtatto",
+              "Eten",
+              "Tip ontvangen – details checken."
+            ],
+            [
+              "Kabanna Rooftop / Kabana",
+              "kabana",
+              "Rooftop",
+              "Naam uit de chat gekoppeld aan geocoder-match Kabana; details checken."
+            ],
+            [
+              "Theatro",
+              "theatro",
+              "Nightlife",
+              "Hier ging de tipgever uit. Programma en toegang nog checken."
+            ]
+          ]
+        },
+        "mounts": [
+          "trip-nav",
+          "trip-hero",
+          "trip-overview",
+          "trip-route",
+          "trip-detail",
+          "trip-highlights",
+          "trip-stay",
+          "trip-food",
+          "trip-practical"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "destination-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "file-like:outputs-datasets-marokko-2027-route-opties-en-tips-dcc5ee1d-geojson"
+            },
+            "actionId": "trip-destination"
+          }
+        ],
+        "installedAt": "2026-12-02T13:29:25.731Z"
+      },
+      {
+        "id": "trip-day-planner",
+        "bundlePath": "./runtime/behaviors/trip-day-planner-eeab1116bdfb6cdd.js",
+        "sourceSha256": "eeab1116bdfb6cddf40d3f1ac2d5a65ea75397b5373ac32ccd6f80d47e161668",
+        "modulePaths": [],
+        "config": {
+          "days": [
+            [
+              "Marrakech",
+              "Marrakech",
+              "Aankomst 16:20 · rustig landen; medina of rooftop",
+              "CITY · FOOD",
+              "Aankomst besloten; verblijf voorgesteld"
+            ],
+            [
+              "Marrakech",
+              "Marrakech",
+              "Souks, medina, eten en sfeer",
+              "CITY · FOOD",
+              "Voorgesteld · 2 nachten genoemd"
+            ],
+            [
+              "Atlas → Aït-Ben-Haddou",
+              "Aït-Ben-Haddou",
+              "Tizi-n-Tichka mogelijk; avond in het oude gedeelte",
+              "MOUNTAINS · KASBAH",
+              "Concept · 1 nacht genoemd"
+            ],
+            [
+              "Ouarzazate / zuidelijke route",
+              "Nog te kiezen",
+              "Mogelijke filmstadstop; geen hotel gekozen",
+              "ROADTRIP · KASBAH",
+              "Concept · vrije nacht 1"
+            ],
+            [
+              "Taznakht / zuidelijke route",
+              "Nog te kiezen",
+              "Lokale ambachten; volgorde en verblijf nog bepalen",
+              "ROADTRIP",
+              "Concept · vrije nacht 2"
+            ],
+            [
+              "Taroudant / omgeving",
+              "Nog te kiezen",
+              "Ommuurde stad; eventueel minder stops en langer blijven",
+              "CITY · ROADTRIP",
+              "Concept · vrije nacht 3"
+            ],
+            [
+              "Flexdag / richting kust",
+              "Nog te kiezen",
+              "Rustdag, extra nacht onderweg of eerder naar de kust",
+              "RELAX · ROADTRIP",
+              "Concept · vrije nacht 4"
+            ],
+            [
+              "Taghazout / Tamraght",
+              "Taghazout / Tamraght",
+              "Surfsfeer en strand; kies één kustbasis",
+              "BEACH · RELAX",
+              "Voorgesteld · 2 nachten genoemd"
+            ],
+            [
+              "Taghazout / Tamraght",
+              "Taghazout / Tamraght",
+              "Chillen, eventueel surfen; laatste volle dag",
+              "BEACH · RELAX",
+              "Voorgesteld"
+            ],
+            [
+              "Kust → Agadir luchthaven",
+              "Geen · terugvlucht",
+              "18:20 vertrek · 00:15 aankomst op 26 april",
+              "ROADTRIP",
+              "Vertrek besloten; vlucht nog boeken"
+            ]
+          ]
+        },
+        "mounts": [
+          "trip-timeline"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-02T13:29:32.194Z"
+      },
+      {
+        "id": "trip-sources",
+        "bundlePath": "./runtime/behaviors/trip-sources-0ed61ef6209f1d3d.js",
+        "sourceSha256": "0ed61ef6209f1d3dc8fd1b6dcbc0c654c3165279a2c8a83978f8751efd17db0a",
+        "modulePaths": [],
+        "config": {
+          "images": [
+            {
+              "path": "../../../inputs/1796213619081-WhatsApp-Image-2026-10-13-at-10.45.12.jpeg",
+              "label": "Alle tips op één kaart · 13 oktober"
+            },
+            {
+              "path": "../../../inputs/1796213877688-WhatsApp-Image-2026-10-12-at-11.02.57.jpeg",
+              "label": "Southern Morocco · zevendaags inspiratievoorstel"
+            },
+            {
+              "path": "../../../inputs/1796213877721-Designer-5-.png",
+              "label": "Designer · aangeleverd sfeerbeeld"
+            }
+          ],
+          "itinerary": [
+            "Dag 1 · Marrakech — aankomst, souks en sfeer",
+            "Dag 2 · Kasbah Bab Ourika & Paradise Valley — van stad naar natuur",
+            "Dag 3 · Tizi-n-Tichka & Kasbah Telouet — over de Atlas, naar de verborgen kasbah",
+            "Dag 4 · Aït-Ben-Haddou & Ouarzazate — werelderfgoed en filmdecors",
+            "Dag 5 · Taznakht — Berbertapijten en ambacht",
+            "Dag 6 · Taroudant — ‘de kleine Marrakech’",
+            "Dag 7 · Tamraght — zon, zee en ontspanning"
+          ]
+        },
+        "mounts": [
+          "trip-sources"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-02T13:32:01.393Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "0d57b3ba-b42c-4045-8c8d-6375a9ef216f",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://esrinederland.maps.arcgis.com",
+      "mapId": "output-61cc7bd8-c50f-443a-9717-1a5c14972ac5",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-02T12:41:11.017Z"
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": []
+  }
+}

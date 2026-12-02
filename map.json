@@ -1,0 +1,1020 @@
+{
+  "operationalLayers": [
+    {
+      "id": "file-like:outputs-datasets-marokko-2027-route-opties-en-tips-dcc5ee1d-geojson",
+      "showLegend": true,
+      "opacity": 1,
+      "title": "Marokko 2027 — route, opties en tips",
+      "visibility": true,
+      "layerType": "ArcGISFeatureLayer",
+      "featureCollection": {
+        "layers": [
+          {
+            "featureSet": {
+              "geometryType": "esriGeometryPoint",
+              "spatialReference": {
+                "wkid": 4326
+              },
+              "features": [
+                {
+                  "geometry": {
+                    "x": -7.9929576,
+                    "y": 31.62503,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "marrakech",
+                    "name": "Marrakech",
+                    "status": "Besloten",
+                    "kind": "route",
+                    "order": 1,
+                    "nights": "2 nachten genoemd",
+                    "note": "Souks, medina, rooftops, eten en sfeer. Startpunt besloten; verblijf nog te boeken.",
+                    "source": "WhatsApp 26 oktober–1 december 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 1
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -7.37523,
+                    "y": 31.29156,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "tizi",
+                    "name": "Tizi-n-Tichka",
+                    "status": "Optie",
+                    "kind": "route",
+                    "order": 2,
+                    "nights": "Niet besproken",
+                    "note": "Spectaculaire rit door de Hoge Atlas. Bergpas, niet automatisch een overnachting.",
+                    "source": "WhatsApp 12 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 2
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -7.12913,
+                    "y": 31.04693,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "ait",
+                    "name": "Aït-Ben-Haddou",
+                    "status": "Waarschijnlijk",
+                    "kind": "route",
+                    "order": 3,
+                    "nights": "1 nacht genoemd",
+                    "note": "Historische ksar. Sterk aanbevolen: slaap in het oude gedeelte. Hotellink ontvangen; naam en beschikbaarheid controleren.",
+                    "source": "WhatsApp 12 en 26 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 3
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -6.9021654,
+                    "y": 30.9188655,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "ouarzazate",
+                    "name": "Ouarzazate",
+                    "status": "Optie",
+                    "kind": "route",
+                    "order": 4,
+                    "nights": "Nog te kiezen",
+                    "note": "Filmstad en mogelijke tussenstop. Niet definitief in de route.",
+                    "source": "WhatsApp 12 oktober 2026; gebruikersbrief; ArcGIS World Geocodingservice",
+                    "OBJECTID": 4
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -7.2053284,
+                    "y": 30.5759775,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "taznakht",
+                    "name": "Taznakht",
+                    "status": "Optie",
+                    "kind": "route",
+                    "order": 5,
+                    "nights": "Nog te kiezen",
+                    "note": "Berbertapijten en lokale ambachten. Mogelijke stop op de zuidelijke route.",
+                    "source": "WhatsApp 12 oktober 2026; gebruikersbrief; ArcGIS World Geocodingservice",
+                    "OBJECTID": 5
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -8.8725113,
+                    "y": 30.4660789,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "taroudant",
+                    "name": "Taroudant",
+                    "status": "Optie",
+                    "kind": "route",
+                    "order": 6,
+                    "nights": "Nog te kiezen",
+                    "note": "Historische ommuurde stad. Mogelijke verblijfplaats op weg naar de kust.",
+                    "source": "WhatsApp 12 oktober 2026; gebruikersbrief; ArcGIS World Geocodingservice",
+                    "OBJECTID": 6
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -8.9718838,
+                    "y": 29.7202298,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "tafraout",
+                    "name": "Tafraout",
+                    "status": "Optie",
+                    "kind": "extra",
+                    "order": 7,
+                    "nights": "Nog te kiezen",
+                    "note": "Anti-Atlas, natuur en mogelijke hike. Omweg; niet standaard ingepland.",
+                    "source": "WhatsApp 12 oktober 2026; gebruikersbrief; ArcGIS World Geocodingservice",
+                    "OBJECTID": 7
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -9.707775,
+                    "y": 30.5463163,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "taghazout",
+                    "name": "Taghazout",
+                    "status": "Waarschijnlijk",
+                    "kind": "route",
+                    "order": 8,
+                    "nights": "2 nachten genoemd",
+                    "note": "Surfsfeer en Atlantische kust. Laatste 2–3 dagen chillen; kiezen tussen Taghazout en Tamraght.",
+                    "source": "WhatsApp 12 en 26 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 8
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -9.6786794,
+                    "y": 30.5058844,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "tamraght",
+                    "name": "Tamraght",
+                    "status": "Waarschijnlijk",
+                    "kind": "extra",
+                    "order": 9,
+                    "nights": "Alternatief voor Taghazout",
+                    "note": "Kustalternatief, niet automatisch een extra hotelstop. Marker bij het door de geocoder gevonden postkantoor in Tamraght; geen accommodatie.",
+                    "source": "WhatsApp 12 oktober 2026; ArcGIS World Geocodingservice, POI Tamraght Aourir",
+                    "OBJECTID": 9
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -9.41307,
+                    "y": 30.325,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "agadir",
+                    "name": "Agadir — luchthaven",
+                    "status": "Besloten",
+                    "kind": "route",
+                    "order": 10,
+                    "nights": "Geen overnachting gepland",
+                    "note": "Eindpunt: Agadir Al Massira. Terugvlucht 25 april 18:20 → 00:15 op 26 april. Gekozen vlucht; boeking niet bevestigd.",
+                    "source": "WhatsApp 26 oktober–1 december 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 10
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -7.763227,
+                    "y": 31.358548,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "ourika",
+                    "name": "Kasbah Bab Ourika / Ourika",
+                    "status": "Optie",
+                    "kind": "extra",
+                    "order": 11,
+                    "nights": "Nog te kiezen",
+                    "note": "Optionele Atlas-uitstap. De chat noemt ook 'Bab Kasbah'; niet bewezen dat daarmee deze locatie wordt bedoeld.",
+                    "source": "Gebruikersbrief; ArcGIS World Geocodingservice",
+                    "OBJECTID": 11
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -5.2705935,
+                    "y": 35.1707215,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "chefchaouen",
+                    "name": "Chefchaouen",
+                    "status": "Alternatief",
+                    "kind": "alternative",
+                    "order": 13,
+                    "nights": "Niet besproken",
+                    "note": "Blauwe stad, markt en wandeling bij zonsondergang. Buiten de zuidelijke hoofdroute.",
+                    "source": "Tips schoonzus Linde, WhatsApp 12 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 12
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -4.9653138,
+                    "y": 34.059766,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "fez",
+                    "name": "Fez",
+                    "status": "Alternatief",
+                    "kind": "alternative",
+                    "order": 14,
+                    "nights": "Niet besproken",
+                    "note": "Medina, inkopen en leerlooierij genoemd. Geen onderdeel van de huidige zuidelijke route.",
+                    "source": "Tips schoonzus Linde, WhatsApp 12 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 13
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -4.7344653,
+                    "y": 32.6796149,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "midelt",
+                    "name": "Midelt",
+                    "status": "Alternatief",
+                    "kind": "alternative",
+                    "order": 15,
+                    "nights": "Tipgever verbleef 1 nacht",
+                    "note": "Rustige tussenstop tijdens de lange rit naar Merzouga in de reis van de tipgever; geen groepsbesluit.",
+                    "source": "Tips schoonzus Linde, WhatsApp 12 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 14
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -4.0181666,
+                    "y": 31.0994621,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "merzouga",
+                    "name": "Merzouga",
+                    "status": "Alternatief",
+                    "kind": "alternative",
+                    "order": 16,
+                    "nights": "Woestijnnacht genoemd als idee",
+                    "note": "Woestijn en buggy's genoemd; tipgever vond de overnachting duur en toeristisch. Vereist herplanning, geen standaard omweg.",
+                    "source": "Tips schoonzus Linde, WhatsApp 12 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 15
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -5.5932683,
+                    "y": 31.5884994,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "todra",
+                    "name": "Todra Kloof",
+                    "status": "Alternatief",
+                    "kind": "alternative",
+                    "order": 17,
+                    "nights": "1 nacht aanbevolen door tipgever",
+                    "note": "Mooie kloof en route, alleen als alternatief. Geen vast onderdeel van de planning.",
+                    "source": "Tips schoonzus Linde, WhatsApp 12 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 16
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -6.0135211,
+                    "y": 31.4329389,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "dades",
+                    "name": "Dades Valley",
+                    "status": "Alternatief",
+                    "kind": "alternative",
+                    "order": 18,
+                    "nights": "Niet besproken",
+                    "note": "Vallei uit de aanvullende tips. Marker bij toeristisch referentiepunt Vallee du Dades; geen exacte hotelplaats.",
+                    "source": "Tips schoonzus Linde, WhatsApp 12 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 17
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -9.7673163,
+                    "y": 31.5095623,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "essaouira",
+                    "name": "Essaouira",
+                    "status": "Alternatief",
+                    "kind": "alternative",
+                    "order": 19,
+                    "nights": "Niet besproken",
+                    "note": "Gemengde tip: veel mensen vinden het leuk; Lindes schoonzus vond het te toeristisch en adviseerde zuidelijker strand.",
+                    "source": "Tips schoonzus Linde, WhatsApp 12 oktober 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 18
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -7.98651,
+                    "y": 31.629234,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "shtatto",
+                    "name": "Shtatto",
+                    "status": "Tip ontvangen",
+                    "kind": "food",
+                    "order": 22,
+                    "nights": "Niet van toepassing",
+                    "note": "Marrakech-tip via Aniek. Details, openingstijden en reserveringen checken.",
+                    "source": "WhatsApp 1 december 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 19
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -7.992985,
+                    "y": 31.626038,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "kabana",
+                    "name": "Kabanna Rooftop / Kabana",
+                    "status": "Tip ontvangen",
+                    "kind": "food",
+                    "order": 23,
+                    "nights": "Niet van toepassing",
+                    "note": "In de chat 'Kabanna rooftop'; geocoder vindt Kabana. Match en actuele details controleren.",
+                    "source": "WhatsApp 1 december 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 20
+                  }
+                },
+                {
+                  "geometry": {
+                    "x": -8.004857,
+                    "y": 31.621517,
+                    "spatialReference": {
+                      "wkid": 4326
+                    }
+                  },
+                  "attributes": {
+                    "id": "theatro",
+                    "name": "Theatro",
+                    "status": "Tip ontvangen",
+                    "kind": "food",
+                    "order": 24,
+                    "nights": "Niet van toepassing",
+                    "note": "Uitgaanstip via Aniek. Programma, toegang en openingstijden nog checken.",
+                    "source": "WhatsApp 1 december 2026; ArcGIS World Geocodingservice",
+                    "OBJECTID": 21
+                  }
+                }
+              ]
+            },
+            "layerDefinition": {
+              "geometryType": "esriGeometryPoint",
+              "type": "Feature Layer",
+              "objectIdField": "OBJECTID",
+              "fields": [
+                {
+                  "alias": "OBJECTID",
+                  "editable": true,
+                  "name": "OBJECTID",
+                  "nullable": true,
+                  "type": "esriFieldTypeOID"
+                },
+                {
+                  "alias": "id",
+                  "editable": true,
+                  "length": 255,
+                  "name": "id",
+                  "nullable": true,
+                  "type": "esriFieldTypeString"
+                },
+                {
+                  "alias": "name",
+                  "editable": true,
+                  "length": 255,
+                  "name": "name",
+                  "nullable": true,
+                  "type": "esriFieldTypeString"
+                },
+                {
+                  "alias": "status",
+                  "editable": true,
+                  "length": 255,
+                  "name": "status",
+                  "nullable": true,
+                  "type": "esriFieldTypeString"
+                },
+                {
+                  "alias": "kind",
+                  "editable": true,
+                  "length": 255,
+                  "name": "kind",
+                  "nullable": true,
+                  "type": "esriFieldTypeString"
+                },
+                {
+                  "alias": "order",
+                  "editable": true,
+                  "name": "order",
+                  "nullable": true,
+                  "type": "esriFieldTypeDouble"
+                },
+                {
+                  "alias": "nights",
+                  "editable": true,
+                  "length": 255,
+                  "name": "nights",
+                  "nullable": true,
+                  "type": "esriFieldTypeString"
+                },
+                {
+                  "alias": "note",
+                  "editable": true,
+                  "length": 255,
+                  "name": "note",
+                  "nullable": true,
+                  "type": "esriFieldTypeString"
+                },
+                {
+                  "alias": "source",
+                  "editable": true,
+                  "length": 255,
+                  "name": "source",
+                  "nullable": true,
+                  "type": "esriFieldTypeString"
+                }
+              ],
+              "drawingInfo": {
+                "labelingInfo": [
+                  {
+                    "labelExpression": "[name]",
+                    "labelExpressionInfo": {
+                      "expression": "$feature[\"name\"]"
+                    },
+                    "maxScale": 0,
+                    "minScale": 5000000,
+                    "repeatLabel": true,
+                    "symbol": {
+                      "type": "esriTS",
+                      "color": [
+                        24,
+                        58,
+                        53,
+                        255
+                      ],
+                      "font": {
+                        "family": "Arial",
+                        "size": 10,
+                        "weight": "bold"
+                      },
+                      "horizontalAlignment": "center",
+                      "kerning": true,
+                      "haloColor": [
+                        255,
+                        250,
+                        241,
+                        255
+                      ],
+                      "haloSize": 1.5,
+                      "rotated": false,
+                      "text": "",
+                      "verticalAlignment": "baseline",
+                      "xoffset": 0,
+                      "yoffset": 0,
+                      "angle": 0
+                    }
+                  }
+                ],
+                "renderer": {
+                  "type": "uniqueValue",
+                  "field1": "status",
+                  "defaultLabel": "Other",
+                  "defaultSymbol": {
+                    "type": "esriSMS",
+                    "color": [
+                      170,
+                      170,
+                      170,
+                      255
+                    ],
+                    "angle": 0,
+                    "xoffset": 0,
+                    "yoffset": 0,
+                    "size": 6,
+                    "style": "esriSMSCircle",
+                    "outline": {
+                      "type": "esriSLS",
+                      "color": [
+                        153,
+                        153,
+                        153,
+                        64
+                      ],
+                      "width": 0.75,
+                      "style": "esriSLSSolid"
+                    }
+                  },
+                  "uniqueValueGroups": [
+                    {
+                      "classes": [
+                        {
+                          "label": "Alternatief",
+                          "symbol": {
+                            "type": "esriSMS",
+                            "color": [
+                              99,
+                              113,
+                              130,
+                              255
+                            ],
+                            "angle": 0,
+                            "xoffset": 0,
+                            "yoffset": 0,
+                            "size": 11,
+                            "style": "esriSMSTriangle",
+                            "outline": {
+                              "type": "esriSLS",
+                              "color": [
+                                255,
+                                250,
+                                241,
+                                255
+                              ],
+                              "width": 2,
+                              "style": "esriSLSSolid"
+                            }
+                          },
+                          "values": [
+                            [
+                              "Alternatief"
+                            ]
+                          ]
+                        },
+                        {
+                          "label": "Optie",
+                          "symbol": {
+                            "type": "esriSMS",
+                            "color": [
+                              179,
+                              78,
+                              54,
+                              255
+                            ],
+                            "angle": 0,
+                            "xoffset": 0,
+                            "yoffset": 0,
+                            "size": 11,
+                            "style": "esriSMSCircle",
+                            "outline": {
+                              "type": "esriSLS",
+                              "color": [
+                                255,
+                                250,
+                                241,
+                                255
+                              ],
+                              "width": 2,
+                              "style": "esriSLSSolid"
+                            }
+                          },
+                          "values": [
+                            [
+                              "Optie"
+                            ]
+                          ]
+                        },
+                        {
+                          "label": "Tip ontvangen",
+                          "symbol": {
+                            "type": "esriSMS",
+                            "color": [
+                              32,
+                              124,
+                              131,
+                              255
+                            ],
+                            "angle": 0,
+                            "xoffset": 0,
+                            "yoffset": 0,
+                            "size": 11,
+                            "style": "esriSMSCircle",
+                            "outline": {
+                              "type": "esriSLS",
+                              "color": [
+                                255,
+                                250,
+                                241,
+                                255
+                              ],
+                              "width": 2,
+                              "style": "esriSLSSolid"
+                            }
+                          },
+                          "values": [
+                            [
+                              "Tip ontvangen"
+                            ]
+                          ]
+                        },
+                        {
+                          "label": "Waarschijnlijk",
+                          "symbol": {
+                            "type": "esriSMS",
+                            "color": [
+                              195,
+                              121,
+                              60,
+                              255
+                            ],
+                            "angle": 0,
+                            "xoffset": 0,
+                            "yoffset": 0,
+                            "size": 11,
+                            "style": "esriSMSCircle",
+                            "outline": {
+                              "type": "esriSLS",
+                              "color": [
+                                255,
+                                250,
+                                241,
+                                255
+                              ],
+                              "width": 2,
+                              "style": "esriSLSSolid"
+                            }
+                          },
+                          "values": [
+                            [
+                              "Waarschijnlijk"
+                            ]
+                          ]
+                        },
+                        {
+                          "label": "Besloten",
+                          "symbol": {
+                            "type": "esriSMS",
+                            "color": [
+                              38,
+                              117,
+                              95,
+                              255
+                            ],
+                            "angle": 0,
+                            "xoffset": 0,
+                            "yoffset": 0,
+                            "size": 15,
+                            "style": "esriSMSDiamond",
+                            "outline": {
+                              "type": "esriSLS",
+                              "color": [
+                                255,
+                                250,
+                                241,
+                                255
+                              ],
+                              "width": 2,
+                              "style": "esriSLSSolid"
+                            }
+                          },
+                          "values": [
+                            [
+                              "Besloten"
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "uniqueValueInfos": [
+                    {
+                      "label": "Alternatief",
+                      "symbol": {
+                        "type": "esriSMS",
+                        "color": [
+                          99,
+                          113,
+                          130,
+                          255
+                        ],
+                        "angle": 0,
+                        "xoffset": 0,
+                        "yoffset": 0,
+                        "size": 11,
+                        "style": "esriSMSTriangle",
+                        "outline": {
+                          "type": "esriSLS",
+                          "color": [
+                            255,
+                            250,
+                            241,
+                            255
+                          ],
+                          "width": 2,
+                          "style": "esriSLSSolid"
+                        }
+                      },
+                      "value": "Alternatief"
+                    },
+                    {
+                      "label": "Optie",
+                      "symbol": {
+                        "type": "esriSMS",
+                        "color": [
+                          179,
+                          78,
+                          54,
+                          255
+                        ],
+                        "angle": 0,
+                        "xoffset": 0,
+                        "yoffset": 0,
+                        "size": 11,
+                        "style": "esriSMSCircle",
+                        "outline": {
+                          "type": "esriSLS",
+                          "color": [
+                            255,
+                            250,
+                            241,
+                            255
+                          ],
+                          "width": 2,
+                          "style": "esriSLSSolid"
+                        }
+                      },
+                      "value": "Optie"
+                    },
+                    {
+                      "label": "Tip ontvangen",
+                      "symbol": {
+                        "type": "esriSMS",
+                        "color": [
+                          32,
+                          124,
+                          131,
+                          255
+                        ],
+                        "angle": 0,
+                        "xoffset": 0,
+                        "yoffset": 0,
+                        "size": 11,
+                        "style": "esriSMSCircle",
+                        "outline": {
+                          "type": "esriSLS",
+                          "color": [
+                            255,
+                            250,
+                            241,
+                            255
+                          ],
+                          "width": 2,
+                          "style": "esriSLSSolid"
+                        }
+                      },
+                      "value": "Tip ontvangen"
+                    },
+                    {
+                      "label": "Waarschijnlijk",
+                      "symbol": {
+                        "type": "esriSMS",
+                        "color": [
+                          195,
+                          121,
+                          60,
+                          255
+                        ],
+                        "angle": 0,
+                        "xoffset": 0,
+                        "yoffset": 0,
+                        "size": 11,
+                        "style": "esriSMSCircle",
+                        "outline": {
+                          "type": "esriSLS",
+                          "color": [
+                            255,
+                            250,
+                            241,
+                            255
+                          ],
+                          "width": 2,
+                          "style": "esriSLSSolid"
+                        }
+                      },
+                      "value": "Waarschijnlijk"
+                    },
+                    {
+                      "label": "Besloten",
+                      "symbol": {
+                        "type": "esriSMS",
+                        "color": [
+                          38,
+                          117,
+                          95,
+                          255
+                        ],
+                        "angle": 0,
+                        "xoffset": 0,
+                        "yoffset": 0,
+                        "size": 15,
+                        "style": "esriSMSDiamond",
+                        "outline": {
+                          "type": "esriSLS",
+                          "color": [
+                            255,
+                            250,
+                            241,
+                            255
+                          ],
+                          "width": 2,
+                          "style": "esriSLSSolid"
+                        }
+                      },
+                      "value": "Besloten"
+                    }
+                  ]
+                }
+              }
+            },
+            "popupInfo": {
+              "popupElements": [
+                {
+                  "type": "fields",
+                  "fieldInfos": [
+                    {
+                      "fieldName": "status",
+                      "isEditable": true,
+                      "label": "status",
+                      "visible": true
+                    },
+                    {
+                      "fieldName": "nights",
+                      "isEditable": true,
+                      "label": "nights",
+                      "visible": true
+                    },
+                    {
+                      "fieldName": "note",
+                      "isEditable": true,
+                      "label": "note",
+                      "visible": true
+                    },
+                    {
+                      "fieldName": "source",
+                      "isEditable": true,
+                      "label": "source",
+                      "visible": true
+                    }
+                  ]
+                }
+              ],
+              "fieldInfos": [
+                {
+                  "fieldName": "status",
+                  "isEditable": true,
+                  "label": "status",
+                  "visible": true
+                },
+                {
+                  "fieldName": "nights",
+                  "isEditable": true,
+                  "label": "nights",
+                  "visible": true
+                },
+                {
+                  "fieldName": "note",
+                  "isEditable": true,
+                  "label": "note",
+                  "visible": true
+                },
+                {
+                  "fieldName": "source",
+                  "isEditable": true,
+                  "label": "source",
+                  "visible": true
+                }
+              ],
+              "title": "{name}"
+            }
+          }
+        ],
+        "showLegend": true
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "world-hillshade-layer",
+        "showLegend": false,
+        "opacity": 1,
+        "title": "World Hillshade",
+        "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      },
+      {
+        "id": "topo-vector-base-layer",
+        "opacity": 1,
+        "title": "World Topo",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/7dc6cea0b1764a1f9af2e679f642f0f5/resources/styles/root.json"
+      }
+    ],
+    "title": "Topographic"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "timeZone": "system",
+  "version": "2.37",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": -1122935.5791456192,
+        "ymin": 3488230.799018264,
+        "xmax": -726074.5282890038,
+        "ymax": 3771353.551786543
+      },
+      "scale": 2311162.217155,
+      "rotation": 0
+    }
+  }
+}

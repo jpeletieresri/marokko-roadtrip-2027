@@ -1,1 +1,147 @@
-<!doctype html><meta charset="utf-8"><title>ArcGIS Nova</title>
+<!doctype html>
+<html lang="en" data-theme="light" data-accent="default" data-design>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ArcGIS Nova app</title>
+    <script src="./locale.js"></script>
+    <link rel="stylesheet" href="https://js.arcgis.com/5.1.3/esri/themes/light/main.css" />
+    <link rel="stylesheet" href="./app.css" />
+    <style id="app-design">
+:root[data-design] .calcite-mode-light {
+  --calcite-color-background: #f3eee5;
+  --calcite-color-foreground-1: #fffaf1;
+  --calcite-color-foreground-2: #ffffff;
+  --calcite-color-text-1: #183a35;
+  --calcite-color-text-2: #656d65;
+  --calcite-color-border-1: #d9cbb6;
+  --calcite-color-brand: #a54d32;
+  --calcite-color-brand-hover: #87402d;
+  --calcite-color-brand-press: #713626;
+  --calcite-color-text-inverse: #ffffff;
+  --calcite-color-status-success: #26755f;
+  --calcite-color-status-warning: #ae651b;
+  --calcite-color-status-danger: #b34e36;
+  --calcite-color-status-info: #207c83;
+  --app-chrome: #173f3b;
+  --app-chrome-text: #fffaf1;
+  --app-chrome-accent: #d9b784;
+  --calcite-color-foreground-3: color-mix(in srgb, var(--calcite-color-foreground-2) 95%, var(--calcite-color-text-1));
+  --calcite-color-text-3: color-mix(in srgb, var(--calcite-color-text-2) 85%, var(--calcite-color-foreground-1));
+  --calcite-color-border-2: color-mix(in srgb, var(--calcite-color-border-1) 75%, var(--calcite-color-foreground-1));
+  --calcite-color-border-3: color-mix(in srgb, var(--calcite-color-border-1) 50%, var(--calcite-color-foreground-1));
+  --calcite-color-border-input: color-mix(in srgb, var(--calcite-color-border-1) 60%, var(--calcite-color-text-1));
+  --app-chrome-muted: color-mix(in srgb, var(--app-chrome-text) 76%, var(--app-chrome));
+  --app-chrome-border: color-mix(in srgb, var(--app-chrome-text) 24%, var(--app-chrome));
+  --app-chrome-block: transparent;
+  --app-header-figure: var(--app-chrome-accent);
+  --app-header-link: var(--app-chrome-text);
+  --app-series-1: #26755f;
+  --app-series-2: #c3793c;
+  --app-series-3: #b34e36;
+  --app-series-4: #207c83;
+  --app-series-5: #173f3b;
+  --app-series-6: #b29254;
+}
+:root[data-design] .calcite-mode-dark {
+  --calcite-color-background: #14110d;
+  --calcite-color-foreground-1: #1c1813;
+  --calcite-color-foreground-2: #29241d;
+  --calcite-color-text-1: #eeebe3;
+  --calcite-color-text-2: #a69d92;
+  --calcite-color-border-1: #4a433b;
+  --calcite-color-brand: #ec8b78;
+  --calcite-color-brand-hover: #ee9988;
+  --calcite-color-brand-press: #f1a798;
+  --calcite-color-text-inverse: #1a0704;
+  --calcite-color-foreground-3: color-mix(in srgb, var(--calcite-color-foreground-2) 95%, var(--calcite-color-text-1));
+  --calcite-color-text-3: color-mix(in srgb, var(--calcite-color-text-2) 85%, var(--calcite-color-foreground-1));
+  --calcite-color-border-2: color-mix(in srgb, var(--calcite-color-border-1) 75%, var(--calcite-color-foreground-1));
+  --calcite-color-border-3: color-mix(in srgb, var(--calcite-color-border-1) 50%, var(--calcite-color-foreground-1));
+  --calcite-color-border-input: color-mix(in srgb, var(--calcite-color-border-1) 60%, var(--calcite-color-text-1));
+  --app-series-1: #ec8b78;
+  --app-series-2: #05cbc6;
+  --app-series-3: #aa5182;
+  --app-series-4: #7bc67b;
+  --app-series-5: #cd98ed;
+  --app-series-6: #a3b3c4;
+  --app-series-7: #d8a942;
+  --app-series-8: #64a9f3;
+}
+:root[data-design] {
+  --app-font: Segoe UI, Arial, sans-serif;
+  --app-heading-size: 24px;
+  --app-gap: 20px;
+  --app-pad: 24px;
+  --app-radius: 24px;
+  --app-overlay-opacity: 0.78;
+  --app-overlay-blur: 24px;
+  --app-control-radius: 6px;
+  --app-block-pad: 20px;
+  --app-type-scale: 1.1538;
+}
+:root[data-design] .app-block {
+  --calcite-font-line-height-relative-snug: 1.55;
+}
+:root[data-design] body {
+  --calcite-font-family: Segoe UI, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+:root[data-design] #app-title {
+  font-size: min(44px, 8vw);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+:root[data-design] .app-region-title,
+:root[data-design] .app-block-title {
+  font-size: 24px;
+}
+:root[data-design] body {
+  --app-rest-shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 14px 28px -18px rgb(0 0 0 / 0.28);
+}
+:root[data-design] #app-title,
+:root[data-design] .app-page-section-title,
+:root[data-design] .app-region-title,
+:root[data-design] .app-block-title {
+  font-family: Georgia, serif;
+}
+:root[data-design] .app-block-value {
+  font-family: Georgia, serif;
+  font-size: max(2.25rem, calc(var(--app-heading-size, 0px) + 16px));
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+:root[data-design] .app-region-header .app-block-value {
+  font-size: max(1.6rem, calc(var(--app-heading-size, 0px) + 8px));
+}
+    </style>
+    <style id="app-element-styles">
+[data-page-section="navigation"] {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 30 !important;
+  padding-block: 8px !important;
+}
+    </style>
+  </head>
+  <body class="calcite-mode-light">
+    <header class="app-header" id="app-header" hidden>
+      <div class="app-identity">
+        <h1 id="app-title"></h1>
+        <p id="app-subtitle" hidden></p>
+      </div>
+      <section class="app-region app-region-header" id="app-region-header" hidden></section>
+    </header>
+    <main class="app-main">
+      <aside class="app-region app-region-left" id="app-region-left" hidden></aside>
+      <div id="app-view"></div>
+      <aside class="app-region app-region-right" id="app-region-right" hidden></aside>
+    </main>
+    <footer class="app-region app-region-footer" id="app-region-footer" hidden></footer>
+    <p id="app-error" hidden></p>
+    <script type="module" src="https://js.arcgis.com/5.1.3/"></script>
+    <script type="module" src="./standalone-auth.js"></script>
+  </body>
+</html>

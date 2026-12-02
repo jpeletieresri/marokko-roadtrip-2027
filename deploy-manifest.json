@@ -1,0 +1,18 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-12-02T12:41:11.017Z",
+  "title": "Marokko Roadtrip 2027",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-12-02T12-41-11-0d57b3ba-b42c-4045-8c8d-6375a9ef216f/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "map.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  },
+  "portalUrl": "https://esrinederland.maps.arcgis.com",
+  "appId": "NYWcCMtwNBh2XcMG",
+  "deploymentUrl": "https://jpeletieresri.github.io/marokko-roadtrip-2027/"
+}
